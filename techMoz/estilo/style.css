@@ -30,7 +30,7 @@ nav{
 
 }
 nav > a {
-    margin: 15px;
+    margin: 16px;
     color: var(--branco);
     text-decoration: none;
     padding: 7px;
